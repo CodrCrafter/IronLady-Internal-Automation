@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Lady AI Assistant</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="chat-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-robot"></i>
+                    <div>
+                        <h1>Iron Lady AI Assistant</h1>
+                        <p class="subtitle">Empowering women through technology</p>
+                    </div>
+                </div>
+                <div class="status">
+                    <span class="status-indicator active"></span>
+                    <span>Online</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Chat Container -->
+        <div class="chat-container">
+            <!-- Welcome message -->
+            <div class="chat-box" id="chatBox">
+                <div class="message bot welcome-message">
+                    <div class="avatar">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <div class="message-content">
+                        <div class="message-sender">Iron Lady AI</div>
+                        <div class="message-text">
+                            <p>Hello! 👋 I'm <strong>Iron Lady AI</strong>, your personal assistant for women's growth and development.</p>
+                            <p>Ask me about:</p>
+                            <ul class="suggestions-list">
+                                <li>📚 Programs & Courses</li>
+                                <li>💼 Career Guidance</li>
+                                <li>🚀 Leadership Skills</li>
+                                <li>🤝 Networking Opportunities</li>
+                                <li>📈 Personal Development</li>
+                            </ul>
+                            <p>How can I assist you today?</p>
+                        </div>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area">
+                <div class="input-wrapper">
+                    <button class="action-btn" id="micButton" title="Voice Input">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                    <input type="text" id="userInput" placeholder="Type your message here..." autocomplete="off">
+                    <button class="action-btn" id="attachButton" title="Attach File">
+                        <i class="fas fa-paperclip"></i>
+                    </button>
+                    <button class="send-btn" id="sendButton" onclick="sendMessage()" title="Send Message">
+                        <i class="fas fa-paper-plane"></i>
+                    </button>
+                </div>
+                <div class="quick-suggestions">
+                    <button class="quick-btn" onclick="setQuickMessage('Tell me about Iron Lady programs')">
+                        <i class="fas fa-graduation-cap"></i> Programs
+                    </button>
+                    <button class="quick-btn" onclick="setQuickMessage('How can Iron Lady help my career?')">
+                        <i class="fas fa-briefcase"></i> Career Help
+                    </button>
+                    <button class="quick-btn" onclick="setQuickMessage('Leadership skills for women')">
+                        <i class="fas fa-chart-line"></i> Leadership
+                    </button>
+                    <button class="quick-btn" onclick="setQuickMessage('Networking opportunities')">
+                        <i class="fas fa-users"></i> Networking
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Typing Indicator -->
+        <div class="typing-indicator" id="typingIndicator">
+            <div class="typing-dots">
+                <div class="dot"></div>
+                <div class="dot"></div>
+                <div class="dot"></div>
+            </div>
+            <span>Iron Lady AI is typing...</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
